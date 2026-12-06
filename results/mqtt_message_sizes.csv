@@ -1,0 +1,7 @@
+message,ctru_light_bytes,kyber512_bytes
+1-RTT Publisher->Broker (ClientHello),1912,2488
+1-RTT Broker->Publisher (ServerHello),1736,2408
+2-RTT Publisher->Broker (ct_v),512,768
+2-RTT Broker->Publisher (key confirmation),118,118
+3-RTT Publisher->Broker (confirmation + data),246,246
+TOTAL,4524,6028

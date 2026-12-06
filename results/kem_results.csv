@@ -1,0 +1,9 @@
+variant,paper_row,keygen_paper_kc,keygen_ours_kc,encaps_paper_kc,encaps_ours_kc,decaps_paper_kc,decaps_ours_kc,stack_keygen_B,stack_encaps_B,stack_decaps_B,keys_original,keys_after_fix
+avrC-sha3,Table6 Ref (C),3688.4,3786.784,2264.6,2306.530,5081.9,5167.061,2425,2326,2998,MATCH,MATCH
+avrASM-montgomery-flash-sha3,Table5 Montgomery,1835.7,1839.615,1332.6,1336.569,2936.4,2945.688,2406,2303,3003,DIFFER,MATCH
+avrASM-montgomery-opt-flash-sha3,Table5 NTT-friendly (flash),1664.3,1668.122,1263.8,1267.697,2798.7,2807.882,2406,2303,2998,DIFFER,MATCH
+avrASM-montgomery-opt-stack-sha3,Table5 NTT-friendly (stack),1663.8,1667.601,1263.1,1267.025,2797.4,2806.600,2404,2303,2998,DIFFER,MATCH
+avrASM-kred-sha3,Table5/6 K-RED2X (ASM-SHA3),1563.1,1558.751,1236.4,1237.798,2760.5,2748.204,2406,2303,2998,DIFFER,MATCH
+avrASM-kred-ascon,Table6 ASM-ASCON,1514.7,1518.134,1247.3,1251.590,2574.7,2584.225,2419,2445,3131,MATCH,MATCH
+avrASM-montgomery-opt-flash-ascon,not in paper,,1627.428,,1281.406,,2643.916,2419,2443,3126,MATCH,MATCH
+avrASM-montgomery-opt-stack-ascon,not in paper,,1626.907,,1280.765,,2642.603,2417,2441,3126,MATCH,MATCH

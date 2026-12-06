@@ -1,0 +1,5 @@
+--- original XKCP asm (from the repo) ---
+[32mabc:d9a0d603f562a1f73671846ebf81920b4e1a8dd059f26128368f098f534cf5e3.[0m
+--- fixed XKCP asm ---
+[32mabc:3a985da74fe225b2045c172d6bd390bd855f086e3e9d525b46bfe24511431532.[0m
+expected: abc:3a985da74fe225b2045c172d6bd390bd855f086e3e9d525b46bfe24511431532
