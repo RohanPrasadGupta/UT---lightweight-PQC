@@ -1,0 +1,6 @@
+[32mempty measurement      : 43 cycles (overhead).[0m
+[32mdelay 1,000 cycles     : 1000.[0m
+[32mdelay 100,000 cycles   : 100037.[0m
+[32mdelay 1,000,000 cycles : 1000502.[0m
+[32mdelay 3,000,000 cycles : 3001401.[0m
+[32mDONE.[0m
