@@ -1,0 +1,48 @@
+===== avrASM-kred-ascon =====
+  28982	    366	   2568	  31916	   7cac	ctru.elf
+KeyGen: 1518134 cycles, stack 2419 B.
+Encaps: 1251590 cycles, stack 2445 B.
+Decaps: 2584225 cycles, stack 3131 B.
+Shared keys MATCH.
+===== avrASM-kred-sha3 =====
+  32228	    326	   2608	  35162	   895a	ctru.elf
+KeyGen: 1558615 cycles, stack 2406 B.
+Encaps: 1237851 cycles, stack 2303 B.
+Decaps: 2747904 cycles, stack 3001 B.
+Shared keys DIFFER.
+===== avrASM-montgomery-flash-sha3 =====
+  32978	    326	   2608	  35912	   8c48	ctru.elf
+KeyGen: 1839431 cycles, stack 2406 B.
+Encaps: 1336472 cycles, stack 2303 B.
+Decaps: 2945365 cycles, stack 3001 B.
+Shared keys DIFFER.
+===== avrASM-montgomery-opt-flash-ascon =====
+  28066	    366	   2568	  31000	   7918	ctru.elf
+KeyGen: 1627428 cycles, stack 2419 B.
+Encaps: 1281406 cycles, stack 2443 B.
+Decaps: 2643916 cycles, stack 3126 B.
+Shared keys MATCH.
+===== avrASM-montgomery-opt-flash-sha3 =====
+  31312	    326	   2608	  34246	   85c6	ctru.elf
+KeyGen: 1667938 cycles, stack 2406 B.
+Encaps: 1267554 cycles, stack 2303 B.
+Decaps: 2807275 cycles, stack 2998 B.
+Shared keys DIFFER.
+===== avrASM-montgomery-opt-stack-ascon =====
+  27432	    864	   2582	  30878	   789e	ctru.elf
+KeyGen: 1626907 cycles, stack 2417 B.
+Encaps: 1280765 cycles, stack 2441 B.
+Decaps: 2642603 cycles, stack 3126 B.
+Shared keys MATCH.
+===== avrASM-montgomery-opt-stack-sha3 =====
+  30678	    824	   2622	  34124	   854c	ctru.elf
+KeyGen: 1667405 cycles, stack 2404 B.
+Encaps: 1266964 cycles, stack 2301 B.
+Decaps: 2806386 cycles, stack 2998 B.
+Shared keys DIFFER.
+===== avrC-sha3 =====
+  52452	    774	   2672	  55898	   da5a	ctru.elf
+KeyGen: 3786784 cycles, stack 2425 B.
+Encaps: 2306530 cycles, stack 2326 B.
+Decaps: 5167061 cycles, stack 2998 B.
+Shared keys MATCH.

@@ -1,0 +1,29 @@
+--- XKCP_KeccackP_1600.S (original)	2026-12-05 12:21:02.952538767 +0700
++++ XKCP_KeccackP_1600.S (fixed)	2026-12-05 12:21:02.953879991 +0700
+@@ -487,8 +487,9 @@
+     in      r0, 0x3F
+     cli
+     out     sp+1, rZ+1
+-    out     sp, rZ          ; Z points to 5 C lanes
++    out     sp, rZ
+     out     0x3F, r0
++    adiw    rZ, 1           ; FIX: SP points to first FREE byte; buffer starts at SP+1
+ 
+     ; Variables used in multiple operations
+     #define rTemp        2        // 8 regs (2-9)
+@@ -610,6 +611,7 @@
+ 
+     in      TCminus,   sp
+     in      TCminus+1, sp+1
++    adiw    TCminus, 1      ; FIX: C lanes start at SP+1
+     movw    TCplus,  TCminus
+     adiw    TCminus, 4*8
+     adiw    TCplus,  1*8
+@@ -799,6 +801,7 @@
+ 
+     in      rX, sp          ; 5 * C
+     in      rX+1, sp+1
++    adiw    rX, 1           ; FIX: C lanes start at SP+1
+     movw    rY, rpState
+     movw    rZ, pRound
+ 

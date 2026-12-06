@@ -1,0 +1,29 @@
+
+=== <Hybrid KEM MQTT Tests> === 
+
+==============>> 1-RTT: Publisher:  	 Simulated Send 	 (adr: 0x16bc6bb40, length: 2488)
+
+==============>> 1-RTT: Broker:  	 Simulated Receive 	 (adr: 0x16bc6b180, length: 2488)
+
+                 1-RTT: Broker:  	 Simulated Send 	 (adr: 0x16bc69ac0, length: 2408) <<============== 
+
+                 2-RTT: Publisher:  	 Simulated Receive 	 (adr: 0x16bc69150, length: 2408) <<============== 
+
+SUCCESS: Hybrid KEM MQTT 1-RTT Handshake simulation passed.
+
+==============>> 2-RTT: Publisher:  	 Simulated Send 	 (adr: 0x16bc6ca80, length: 768)
+
+==============>> 2-RTT: Broker:  	 Simulated Receive 	 (adr: 0x16bc6ca80, length: 768)
+
+                 2-RTT: Broker:  	 Simulated Send 	 (adr: 0x16bc68a20, length: 118) <<============== 
+
+                 2-RTT: Publisher:  	 Simulated Receive 	 (adr: 0x16bc689a0, length: 118) <<============== 
+
+SUCCESS: Hybrid KEM MQTT 2-RTT Handshake simulation passed.
+
+==============>> 3-RTT: Publisher:  	 Simulated Send 	 (adr: 0x16bc687e0, length: 246)
+
+==============>> 3-RTT: Broker:  	 Simulated Receive 	 (adr: 0x16bc686e0, length: 246)
+
+SUCCESS: Hybrid KEM MQTT 3-RTT Handshake simulation passed.
+

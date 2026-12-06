@@ -1,0 +1,8 @@
+*.o
+*.elf
+*.hex
+*.map
+*.bak
+.DS_Store
+CTRU-Light-and-PQC-on-AVR/
+results/avr*/
