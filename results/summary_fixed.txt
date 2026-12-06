@@ -1,0 +1,20 @@
+===== results/avrASM-kred-sha3 (FIXED) =====
+[32mKeyGen: 1558751 cycles, stack 2406 B.[0m
+[32mEncaps: 1237798 cycles, stack 2303 B.[0m
+[32mDecaps: 2748204 cycles, stack 2998 B.[0m
+[32mShared keys MATCH.[0m
+===== results/avrASM-montgomery-flash-sha3 (FIXED) =====
+[32mKeyGen: 1839615 cycles, stack 2406 B.[0m
+[32mEncaps: 1336569 cycles, stack 2303 B.[0m
+[32mDecaps: 2945688 cycles, stack 3003 B.[0m
+[32mShared keys MATCH.[0m
+===== results/avrASM-montgomery-opt-flash-sha3 (FIXED) =====
+[32mKeyGen: 1668122 cycles, stack 2406 B.[0m
+[32mEncaps: 1267697 cycles, stack 2303 B.[0m
+[32mDecaps: 2807882 cycles, stack 2998 B.[0m
+[32mShared keys MATCH.[0m
+===== results/avrASM-montgomery-opt-stack-sha3 (FIXED) =====
+[32mKeyGen: 1667601 cycles, stack 2404 B.[0m
+[32mEncaps: 1267025 cycles, stack 2303 B.[0m
+[32mDecaps: 2806600 cycles, stack 2998 B.[0m
+[32mShared keys MATCH.[0m
